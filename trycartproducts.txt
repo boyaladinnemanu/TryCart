@@ -1,1 +1,862 @@
-this is my json file
+{
+    "title": "Premium Oval Glasses - Black Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665361/glasses/glasses/eyeglasses/2/product/pm0548_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665361/glasses/glasses/eyeglasses/2/product/pm0548_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665354/glasses/glasses/eyeglasses/2/product/pm0548_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665364/glasses/glasses/eyeglasses/2/product/pm0548_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665357/glasses/glasses/eyeglasses/2/product/pm0548_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665348/glasses/glasses/eyeglasses/2/product/pm0548_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 215,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "price": 2499,
+    "description": "Stylish oval glasses with high-quality frames in black color. Designed for comfort and elegance.",
+    "is_prime": true,
+    "shape": "Oval",
+    "category": "Eyeglasses",
+    "color": "Black",
+    "product_id": "pm0548",
+    "transparentimg_url": "https://iili.io/3Vau6uI.png",
+    "similar_products": [
+        "pm0549",
+        "pm0550",
+        "pm0892",
+        "pm0982"
+    ]
+}
+,
+{
+  "title": "Premium Oval Glasses - Purple Edition",
+  "image_urls": [
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665356/glasses/glasses/eyeglasses/2/product/pm0549_0.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665359/glasses/glasses/eyeglasses/2/product/pm0549_1.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665353/glasses/glasses/eyeglasses/2/product/pm0549_2.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665347/glasses/glasses/eyeglasses/2/product/pm0549_3.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665360/glasses/glasses/eyeglasses/2/product/pm0549_m0.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665348/glasses/glasses/eyeglasses/2/product/pm0549_w0.jpg.jpg"
+  ],
+  "brand": "VisionCraft",
+  "total_reviews": 189,
+  "rating": 4.3,
+  "availability": "In Stock",
+  "price": 2299,
+  "description": "Elegant purple frames with a comfortable fit and sleek design.",
+  "shape": "Oval",
+  "color": "Purple",
+  "product_id": "pm0549",
+  "similar_products": ["pm0548", "pm0550", "pm0892", "pm0982"],
+  "transparentimg_url": "https://iili.io/3VaVGkX.png"
+}
+,
+{
+    "title": "Premium Oval Glasses - Gold Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665352/glasses/glasses/eyeglasses/2/product/pm0550_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665351/glasses/glasses/eyeglasses/2/product/pm0550_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665349/glasses/glasses/eyeglasses/2/product/pm0550_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665342/glasses/glasses/eyeglasses/2/product/pm0550_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665365/glasses/glasses/eyeglasses/2/product/pm0550_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665350/glasses/glasses/eyeglasses/2/product/pm0550_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 220,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "price": 2599,
+    "description": "Gold frames with a chic design, perfect for formal and casual wear.",
+    "shape": "Oval",
+    "color": "Gold",
+    "product_id": "pm0550",
+    "similar_products": ["pm0548", "pm0549", "pm0892", "pm0982"],
+    "transparentimg_url": "https://iili.io/3Va0zGI.png"
+}
+,
+            
+{
+    "title": "Premium Oval Glasses - Orange Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665349/glasses/glasses/eyeglasses/2/product/pm0892_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665366/glasses/glasses/eyeglasses/2/product/pm0892_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665345/glasses/glasses/eyeglasses/2/product/pm0892_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665363/glasses/glasses/eyeglasses/2/product/pm0892_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665363/glasses/glasses/eyeglasses/2/product/pm0892_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665362/glasses/glasses/eyeglasses/2/product/pm0892_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 199,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "price": 2499,
+    "description": "Orange frame glasses with a modern look and lightweight feel.",
+    "shape": "Oval",
+    "color": "Orange",
+    "product_id": "pm0892",
+    "similar_products": ["pm0548", "pm0549", "pm0550", "pm0982"],
+    "transparentimg_url": "https://iili.io/3Va841e.png"
+}
+,
+ {
+  "title": "Premium Oval Glasses - White Edition",
+  "image_urls": [
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665352/glasses/glasses/eyeglasses/2/product/pm0982_0.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665359/glasses/glasses/eyeglasses/2/product/pm0982_1.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665346/glasses/glasses/eyeglasses/2/product/pm0982_2.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665358/glasses/glasses/eyeglasses/2/product/pm0982_3.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665346/glasses/glasses/eyeglasses/2/product/pm0982_m0.jpg.jpg",
+    "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665355/glasses/glasses/eyeglasses/2/product/pm0982_w0.jpg.jpg"
+  ],
+  "brand": "VisionCraft",
+  "total_reviews": 210,
+  "rating": 4.6,
+  "availability": "In Stock",
+  "price": 2599,
+  "description": "Elegant white frames for a refined and minimalistic look.",
+  "shape": "Oval",
+  "color": "White",
+  "product_id": "pm0982",
+  "similar_products": ["pm0548", "pm0549", "pm0550", "pm0892"],
+  "transparentimg_url": "https://iili.io/3VaPO6N.png"
+}
+
+            
+{
+    "title": "Premium Oval Glasses - Pink Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665708/glasses/glasses/eyeglasses/1/product/pm0569_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665685/glasses/glasses/eyeglasses/1/product/pm0569_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665597/glasses/glasses/eyeglasses/1/product/pm0569_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665439/glasses/glasses/eyeglasses/1/product/pm0569_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665465/glasses/glasses/eyeglasses/1/product/pm0569_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668503/glasses/glasses/eyeglasses/1/product/pm0569_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 215,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "price": 2499,
+    "description": "Lightweight premium oval glasses with a comfortable fit and stylish design.",
+    "is_prime": true,
+    "shape": "Oval",
+    "category": "Eyeglasses",
+    "color": "Pink",
+    "product_id":"pm0569",
+    "similar_products":["pm0571","pm0601","pm0904","pm0905"],
+    "transparentimg_url": "https://iili.io/3Vcnm57.png"
+}
+
+{
+    "title": "VisionCraft Sleek Brown - White Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665513/glasses/glasses/eyeglasses/1/product/pm0571_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665474/glasses/glasses/eyeglasses/1/product/pm0571_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665600/glasses/glasses/eyeglasses/1/product/pm0571_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665430/glasses/glasses/eyeglasses/1/product/pm0571_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668498/glasses/glasses/eyeglasses/1/product/pm0571_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665511/glasses/glasses/eyeglasses/1/product/pm0571_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 189,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "price": 2299,
+    "description": "Elegant brown frames with flexible hinges for everyday wear.",
+    "shape": "Oval",
+    "color": "White",
+    "product_id":"pm0571",
+    "similar_products": ["pm0569", "pm0601", "pm0904", "pm0905"],
+    "transparentimg_url": "https://iili.io/3Vc3L8u.png"
+}
+,
+            
+{
+    "title": "VisionCraft Clear Grey - Brown Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665534/glasses/glasses/eyeglasses/1/product/pm0601_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665519/glasses/glasses/eyeglasses/1/product/pm0601_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665510/glasses/glasses/eyeglasses/1/product/pm0601_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665435/glasses/glasses/eyeglasses/1/product/pm0601_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665441/glasses/glasses/eyeglasses/1/product/pm0601_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665693/glasses/glasses/eyeglasses/1/product/pm0601_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 143,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "price": 2399,
+    "description": "Translucent grey oval glasses with sleek temples and comfortable nose pads.",
+    "shape": "Oval",
+    "color": "Brown",
+    "product_id": "pm0601",
+    "similar_products": ["pm0569", "pm0571", "pm0904", "pm0905"],
+    "transparentimg_url": "https://iili.io/3Vc7AEF.png"
+}
+,
+{
+    "title": "VisionCraft Retro Blue - Green Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665447/glasses/glasses/eyeglasses/1/product/pm0904_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665452/glasses/glasses/eyeglasses/1/product/pm0904_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665431/glasses/glasses/eyeglasses/1/product/pm0904_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665576/glasses/glasses/eyeglasses/1/product/pm0904_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665471/glasses/glasses/eyeglasses/1/product/pm0904_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665453/glasses/glasses/eyeglasses/1/product/pm0904_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 172,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "price": 2599,
+    "description": "Vintage-style blue frames with premium hinges and a bold personality.",
+    "shape": "Oval",
+    "color": "Green",
+    "product_id": "pm0904",
+    "similar_products": ["pm0569", "pm0571", "pm0601", "pm0905"],
+    "transparentimg_url": "https://iili.io/3VcGW79.png"
+}
+,
+{
+    "title": "VisionCraft Matte Green - Orange Edition",
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665515/glasses/glasses/eyeglasses/1/product/pm0905_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665504/glasses/glasses/eyeglasses/1/product/pm0905_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665457/glasses/glasses/eyeglasses/1/product/pm0905_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665501/glasses/glasses/eyeglasses/1/product/pm0905_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665530/glasses/glasses/eyeglasses/1/product/pm0905_m0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665768/glasses/glasses/eyeglasses/1/product/pm0905_w0.jpg.jpg"
+    ],
+    "brand": "VisionCraft",
+    "total_reviews": 198,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "price": 2699,
+    "description": "Matte green glasses that combine durability and modern styling.",
+    "shape": "Oval",
+    "color": "Orange",
+    "product_id": "pm0905",
+    "similar_products": ["pm0569", "pm0571", "pm0601", "pm0904"],
+    "transparentimg_url": "https://iili.io/3VchDOP.png"
+}
+
+            
+ 
+    {
+    "product_id": "pl5156",
+    "title": "Black Elegance Eyeglasses",
+    "description": "Stylish black eyeglasses with a sleek, modern design. Perfect for a timeless look.",
+    "rating": 4.7,
+    "price": 2199,
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668743/glasses/glasses/eyeglasses/3/product/pl5156_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668727/glasses/glasses/eyeglasses/3/product/pl5156_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668795/glasses/glasses/eyeglasses/3/product/pl5156_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665892/glasses/glasses/eyeglasses/3/product/pl5156_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668792/glasses/glasses/eyeglasses/3/product/pl5156_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 180,
+    "availability": "In Stock",
+    "shape": "Oval",
+    "color": "Black",
+    "similar_products": ["pl5157", "pl5370", "pl5371", "pl7794"],
+    "transparentimg_url": "https://iili.io/3Vc4A21.png"
+}
+,
+{
+    "product_id": "pl5157",
+    "title": "Pink Glam Eyeglasses",
+    "description": "Elegant pink eyeglasses designed for a chic and glamorous look.",
+    "rating": 4.6,
+    "price": 1899,
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665896/glasses/glasses/eyeglasses/3/product/pl5157_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665895/glasses/glasses/eyeglasses/3/product/pl5157_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665887/glasses/glasses/eyeglasses/3/product/pl5157_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665905/glasses/glasses/eyeglasses/3/product/pl5157_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665892/glasses/glasses/eyeglasses/3/product/pl5157_m0.jpg.jpg"
+    ],
+    "brand": "EleganceOptics",
+    "total_reviews": 250,
+    "availability": "In Stock",
+    "shape": "Oval",
+    "color": "Pink",
+    "similar_products": ["pl5156", "pl5370", "pl5371", "pl7794"],
+    "transparentimg_url": "https://iili.io/3VcQiwF.png"
+}
+,
+    {
+    "product_id": "pl5370",
+    "title": "White Luxe Eyeglasses",
+    "description": "Classic white eyeglasses with a vintage twist. Stylish, durable, and fashionable.",
+    "rating": 4.8,
+    "price": 2399,
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665894/glasses/glasses/eyeglasses/3/product/pl5370_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668746/glasses/glasses/eyeglasses/3/product/pl5370_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665900/glasses/glasses/eyeglasses/3/product/pl5370_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668763/glasses/glasses/eyeglasses/3/product/pl5370_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668751/glasses/glasses/eyeglasses/3/product/pl5370_m0.jpg.jpg"
+    ],
+    "brand": "RetroVision",
+    "total_reviews": 320,
+    "availability": "In Stock",
+    "shape": "Oval",
+    "color": "White",
+    "similar_products": ["pl5156", "pl5371", "pl5157", "pl7794"],
+    "transparentimg_url": "https://iili.io/3VlfxRe.png"
+}
+,
+  {
+    "product_id": "pl5371",
+    "title": "Black Onyx Eyeglasses",
+    "description": "Sleek black eyeglasses for a modern, professional, and sophisticated look.",
+    "rating": 4.5,
+    "price": 2099,
+    "image_urls": [
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668768/glasses/glasses/eyeglasses/3/product/pl5371_0.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668760/glasses/glasses/eyeglasses/3/product/pl5371_1.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668774/glasses/glasses/eyeglasses/3/product/pl5371_2.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668788/glasses/glasses/eyeglasses/3/product/pl5371_3.jpg.jpg",
+        "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666064/glasses/glasses/eyeglasses/3/product/pl5371_w0.jpg.jpg"
+    ],
+    "brand": "NextVision",
+    "total_reviews": 150,
+    "availability": "In Stock",
+    "shape": "Oval",
+    "color": "Black",
+    "similar_products": ["pl5156", "pl5370", "pl5157", "pl7794"],
+    "transparentimg_url": "https://iili.io/3Vlxe72.png"
+}
+,
+   [
+    {
+        "product_id": "pl7794",
+        "title": "Brown Elegance Eyeglasses",
+        "description": "Trendy brown eyeglasses designed to make a bold statement.",
+        "rating": 4.7,
+        "price": 2299,
+        "image_urls": [
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668778/glasses/glasses/eyeglasses/3/product/pl7794_0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668771/glasses/glasses/eyeglasses/3/product/pl7794_1.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665898/glasses/glasses/eyeglasses/3/product/pl7794_2.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665894/glasses/glasses/eyeglasses/3/product/pl7794_3.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668741/glasses/glasses/eyeglasses/3/product/pl7794_w0.jpg.jpg"
+        ],
+        "brand": "BoldVision",
+        "total_reviews": 280,
+        "availability": "In Stock",
+        "shape": "Oval",
+        "color": "Brown",
+        "similar_products": ["pl5156", "pl5370", "pl5157", "pl5371"],
+        "transparentimg_url": "https://iili.io/3VlYmQV.png"
+    },
+    {
+        "title": "Elegant Black Eyeglasses",
+        "description": "Sleek black eyeglasses with a stylish finish, perfect for any occasion.",
+        "rating": 4.6,
+        "price": 2499,
+        "image_urls": [
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666231/glasses/glasses/eyeglasses/4/product/pl7485_0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666235/glasses/glasses/eyeglasses/4/product/pl7485_1.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666229/glasses/glasses/eyeglasses/4/product/pl7485_2.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666235/glasses/glasses/eyeglasses/4/product/pl7485_3.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666064/glasses/glasses/eyeglasses/4/product/pl7485_m0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740665982/glasses/glasses/eyeglasses/4/product/pl7485_w0.jpg.jpg"
+        ],
+        "brand": "VisionCraft",
+        "total_reviews": 340,
+        "availability": "In Stock",
+        "shape": "Oval",
+        "color": "Black",
+        "product_id": "pl7485",
+        "similar_products": ["pl7487", "pl7771", "pl7772"],
+        "transparentimg_url": "https://iili.io/3VllVhx.png"
+    },
+    {
+        "title": "Sophisticated Brown Eyeglasses",
+        "description": "Trendy brown eyeglasses, combining sophistication with contemporary design.",
+        "rating": 4.5,
+        "price": 2199,
+        "image_urls": [
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666198/glasses/glasses/eyeglasses/4/product/pl7487_0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666142/glasses/glasses/eyeglasses/4/product/pl7487_1.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666198/glasses/glasses/eyeglasses/4/product/pl7487_2.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666318/glasses/glasses/eyeglasses/4/product/pl7487_3.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666210/glasses/glasses/eyeglasses/4/product/pl7487_m0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666231/glasses/glasses/eyeglasses/4/product/pl7487_w0.jpg.jpg"
+        ],
+        "brand": "EleganceOptics",
+        "total_reviews": 230,
+        "availability": "In Stock",
+        "shape": "Oval",
+        "color": "White",
+        "product_id": "pl7487",
+        "similar_products": ["pl7485", "pl7771", "pl7772"],
+        "transparentimg_url": "https://iili.io/3Vl1cOu.png"
+    },
+    {
+        "title": "Classic Black Frames",
+        "description": "Perfectly crafted black eyeglasses for a timeless and refined look.",
+        "rating": 4.8,
+        "price": 2299,
+        "image_urls": [
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666185/glasses/glasses/eyeglasses/4/product/pl7771_0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666218/glasses/glasses/eyeglasses/4/product/pl7771_1.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666099/glasses/glasses/eyeglasses/4/product/pl7771_2.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666024/glasses/glasses/eyeglasses/4/product/pl7771_3.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666234/glasses/glasses/eyeglasses/4/product/pl7771_m0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666229/glasses/glasses/eyeglasses/4/product/pl7771_w0.jpg.jpg"
+        ],
+        "brand": "NextVision",
+        "total_reviews": 150,
+        "availability": "In Stock",
+        "shape": "Oval",
+        "color": "Brown",
+        "product_id": "pl7771",
+        "similar_products": ["pl7485", "pl7487", "pl7772"],
+        "transparentimg_url": "https://iili.io/3VlESTu.png"
+    },
+    {
+        "title": "Vintage Brown Eyeglasses",
+        "description": "Retro-inspired brown eyeglasses with a touch of vintage charm.",
+        "rating": 4.7,
+        "price": 2399,
+        "image_urls": [
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668957/glasses/glasses/eyeglasses/4/product/pl7772_0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740668944/glasses/glasses/eyeglasses/4/product/pl7772_1.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666134/glasses/glasses/eyeglasses/4/product/pl7772_2.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666104/glasses/glasses/eyeglasses/4/product/pl7772_3.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666233/glasses/glasses/eyeglasses/4/product/pl7772_m0.jpg.jpg",
+            "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666133/glasses/glasses/eyeglasses/4/product/pl7772_w0.jpg.jpg"
+        ],
+        "brand": "RetroVision",
+        "total_reviews": 300,
+        "availability": "In Stock",
+        "shape": "Oval",
+        "color": "Red",
+        "product_id": "pl7772",
+        "similar_products": ["pl7485", "pl7487", "pl7771"],
+        "transparentimg_url": "https://iili.io/3VlMUqx.png"
+    }
+]
+
+    [
+  {
+    "product_id": "smt6168",
+    "title": "Stylish Oval Sunglasses - Grey Edition",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669684/glasses/glasses/sunglasses/0/product/smt6168_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669693/glasses/glasses/sunglasses/0/product/smt6168_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669696/glasses/glasses/sunglasses/0/product/smt6168_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669687/glasses/glasses/sunglasses/0/product/smt6168_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669694/glasses/glasses/sunglasses/0/product/smt6168_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669685/glasses/glasses/sunglasses/0/product/smt6168_w0.jpg.jpg"
+    ],
+    "brand": "SunVista",
+    "total_reviews": 320,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "price": 1999,
+    "description": "Trendy grey oval sunglasses designed for everyday elegance and UV protection.",
+    "shape": "Oval",
+    "color": "Grey",
+    "transparentimg_url": "https://iili.io/3VuMRN2.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["smt6169", "smt7054"]
+  },
+  {
+    "product_id": "smt6169",
+    "title": "Bold Oval Sunglasses - Black Edition",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669688/glasses/glasses/sunglasses/0/product/smt6169_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669683/glasses/glasses/sunglasses/0/product/smt6169_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669700/glasses/glasses/sunglasses/0/product/smt6169_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669699/glasses/glasses/sunglasses/0/product/smt6169_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669697/glasses/glasses/sunglasses/0/product/smt6169_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669681/glasses/glasses/sunglasses/0/product/smt6169_w0.jpg.jpg"
+    ],
+    "brand": "SunVista",
+    "total_reviews": 290,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "price": 2099,
+    "description": "Bold black oval sunglasses for a confident and classy appearance.",
+    "shape": "Oval",
+    "color": "Black",
+    "transparentimg_url": "https://iili.io/3Vu6MJ4.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["smt6168", "smt7054"]
+  },
+  {
+    "product_id": "smt7054",
+    "title": "Classic Oval Sunglasses - Black",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669680/glasses/glasses/sunglasses/0/product/smt7054_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669698/glasses/glasses/sunglasses/0/product/smt7054_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669679/glasses/glasses/sunglasses/0/product/smt7054_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669690/glasses/glasses/sunglasses/0/product/smt7054_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669702/glasses/glasses/sunglasses/0/product/smt7054_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669703/glasses/glasses/sunglasses/0/product/smt7054_w0.jpg.jpg"
+    ],
+    "brand": "SunVista",
+    "total_reviews": 270,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "price": 1899,
+    "description": "Classic black oval sunglasses built for durability and timeless fashion.",
+    "shape": "Oval",
+    "color": "Black",
+    "transparentimg_url": "https://iili.io/3Vu6X1n.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["smt6168", "smt6169"]
+  }
+]
+
+
+[
+  {
+    "product_id": "spl5096",
+    "title": "Retro Square Sunglasses - Brown Tint",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669489/glasses/glasses/sunglasses/1/product/spl5096_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669494/glasses/glasses/sunglasses/1/product/spl5096_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669482/glasses/glasses/sunglasses/1/product/spl5096_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669487/glasses/glasses/sunglasses/1/product/spl5096_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669493/glasses/glasses/sunglasses/1/product/spl5096_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 245,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "price": 1799,
+    "description": "Chic brown-tinted square sunglasses combining retro charm with modern style.",
+    "shape": "Oval",
+    "color": "Yellow",
+    "transparentimg_url": "https://iili.io/3VRzA1S.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl5368", "spl6012"]
+  },
+  {
+    "product_id": "spl5368",
+    "title": "Urban Square Sunglasses - Dark Grey",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669501/glasses/glasses/sunglasses/1/product/spl5368_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669486/glasses/glasses/sunglasses/1/product/spl5368_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669505/glasses/glasses/sunglasses/1/product/spl5368_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669492/glasses/glasses/sunglasses/1/product/spl5368_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669495/glasses/glasses/sunglasses/1/product/spl5368_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 212,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "price": 1850,
+    "description": "Minimalistic square sunglasses in dark grey, perfect for urban explorers.",
+    "shape": "Circle",
+    "color": "Floral",
+    "transparentimg_url": "https://iili.io/3VRuY7t.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl5096", "spl6012"]
+  },
+  {
+    "product_id": "spl6012",
+    "title": "Modern Square Sunglasses - Jet Black",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669497/glasses/glasses/sunglasses/1/product/spl6012_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669500/glasses/glasses/sunglasses/1/product/spl6012_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669498/glasses/glasses/sunglasses/1/product/spl6012_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669496/glasses/glasses/sunglasses/1/product/spl6012_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669504/glasses/glasses/sunglasses/1/product/spl6012_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 198,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "price": 1750,
+    "description": "Bold black square sunglasses offering a sleek and stylish silhouette.",
+    "shape": "Circle",
+    "color": "Pink",
+    "transparentimg_url": "https://iili.io/3VRRQqv.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl5096", "spl5368"]
+  }
+]
+[
+  {
+    "product_id": "spl5903",
+    "title": "Retro Oval Sunglasses - Yellow Tint",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666523/glasses/glasses/sunglasses/2/product/spl5903_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666524/glasses/glasses/sunglasses/2/product/spl5903_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666541/glasses/glasses/sunglasses/2/product/spl5903_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666499/glasses/glasses/sunglasses/2/product/spl5903_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666597/glasses/glasses/sunglasses/2/product/spl5903_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666540/glasses/glasses/sunglasses/2/product/spl5903_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 150,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "price": 1800,
+    "description": "Retro oval sunglasses with yellow tint, offering a bold, vintage-inspired look.",
+    "shape": "Oval",
+    "color": "Yellow",
+    "transparentimg_url": "https://iili.io/3VRzA1S.png",
+    "is_prime": true,
+    "category": "Sunglasses",
+    "similar_products": ["spl5905", "spl7796", "spl7797"]
+  },
+  {
+    "product_id": "spl5905",
+    "title": "Urban Square Sunglasses - Black Frame",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666513/glasses/glasses/sunglasses/2/product/spl5905_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666526/glasses/glasses/sunglasses/2/product/spl5905_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666518/glasses/glasses/sunglasses/2/product/spl5905_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666510/glasses/glasses/sunglasses/2/product/spl5905_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666515/glasses/glasses/sunglasses/2/product/spl5905_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666530/glasses/glasses/sunglasses/2/product/spl5905_w0.jpg.jpg"
+    ],
+    "brand": "UrbanVision",
+    "total_reviews": 110,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "price": 1600,
+    "description": "Square sunglasses with a stylish black frame and high-quality lenses.",
+    "shape": "Square",
+    "color": "Black",
+    "transparentimg_url": "https://iili.io/3VR63Ol.png",
+    "is_prime": true,
+    "category": "Sunglasses",
+    "similar_products": ["spl5903", "spl7796", "spl7797"]
+  },
+  {
+    "product_id": "spl7796",
+    "title": "Modern Round Sunglasses - Pink",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666545/glasses/glasses/sunglasses/2/product/spl7796_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666544/glasses/glasses/sunglasses/2/product/spl7796_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666547/glasses/glasses/sunglasses/2/product/spl7796_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666542/glasses/glasses/sunglasses/2/product/spl7796_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666545/glasses/glasses/sunglasses/2/product/spl7796_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666546/glasses/glasses/sunglasses/2/product/spl7796_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 180,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "price": 1750,
+    "description": "Sleek pink round sunglasses with a chic, modern design.",
+    "shape": "Circle",
+    "color": "Pink",
+    "transparentimg_url": "https://iili.io/3VRPG4e.png",
+    "is_prime": true,
+    "category": "Sunglasses",
+    "similar_products": ["spl5903", "spl5905", "spl7797"]
+  },
+  {
+    "product_id": "spl7797",
+    "title": "Classic Round Sunglasses - Blue Tint",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666541/glasses/glasses/sunglasses/2/product/spl7797_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666539/glasses/glasses/sunglasses/2/product/spl7797_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666545/glasses/glasses/sunglasses/2/product/spl7797_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666543/glasses/glasses/sunglasses/2/product/spl7797_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669437/glasses/glasses/sunglasses/2/product/spl7797_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740666520/glasses/glasses/sunglasses/2/product/spl7797_w0.jpg.jpg"
+    ],
+    "brand": "ClassicStyle",
+    "total_reviews": 140,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "price": 1700,
+    "description": "Classic round sunglasses with blue-tinted lenses for a refreshing look.",
+    "shape": "Circle",
+    "color": "Blue",
+    "transparentimg_url": "https://iili.io/3VRLUF9.png",
+    "is_prime": true,
+    "category": "Sunglasses",
+    "similar_products": ["spl5903", "spl5905", "spl7796"]
+  }
+]
+[
+  {
+    "product_id": "spl6812",
+    "title": "Retro Oval Sunglasses - Yellow Tint",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669530/glasses/glasses/sunglasses/3/product/spl6812_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669533/glasses/glasses/sunglasses/3/product/spl6812_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669555/glasses/glasses/sunglasses/3/product/spl6812_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669550/glasses/glasses/sunglasses/3/product/spl6812_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669559/glasses/glasses/sunglasses/3/product/spl6812_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669548/glasses/glasses/sunglasses/3/product/spl6812_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 150,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "price": 1800,
+    "description": "Retro oval sunglasses with yellow tint, offering a bold, vintage-inspired look.",
+    "shape": "Circle",
+    "color": "Yellow",
+    "transparentimg_url": "https://iili.io/3VRmlZG.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl6813", "spl6814", "spl6815", "spl7538"]
+  },
+  {
+    "product_id": "spl6813",
+    "title": "Urban Square Sunglasses - Black Frame",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669557/glasses/glasses/sunglasses/3/product/spl6813_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669538/glasses/glasses/sunglasses/3/product/spl6813_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669539/glasses/glasses/sunglasses/3/product/spl6813_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669570/glasses/glasses/sunglasses/3/product/spl6813_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669532/glasses/glasses/sunglasses/3/product/spl6813_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669532/glasses/glasses/sunglasses/3/product/spl6813_w0.jpg.jpg"
+    ],
+    "brand": "UrbanVision",
+    "total_reviews": 110,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "price": 1600,
+    "description": "Square sunglasses with a stylish black frame and high-quality lenses.",
+    "shape": "Circle",
+    "color": "Brown",
+    "transparentimg_url": "https://iili.io/3V5FT6g.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl6812", "spl6814", "spl6815", "spl7538"]
+  },
+  {
+    "product_id": "spl6814",
+    "title": "Modern Round Sunglasses - Pink",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669542/glasses/glasses/sunglasses/3/product/spl6814_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669529/glasses/glasses/sunglasses/3/product/spl6814_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669536/glasses/glasses/sunglasses/3/product/spl6814_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669535/glasses/glasses/sunglasses/3/product/spl6814_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669558/glasses/glasses/sunglasses/3/product/spl6814_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669540/glasses/glasses/sunglasses/3/product/spl6814_w0.jpg.jpg"
+    ],
+    "brand": "StyleCraft",
+    "total_reviews": 180,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "price": 1750,
+    "description": "Sleek pink round sunglasses with a chic, modern design.",
+    "shape": "Circle",
+    "color": "Black",
+    "transparentimg_url": "https://iili.io/3V5f7hN.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl6812", "spl6813", "spl6815", "spl7538"]
+  },
+  {
+    "product_id": "spl6815",
+    "title": "Classic Round Sunglasses - Blue Tint",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669563/glasses/glasses/sunglasses/3/product/spl6815_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669534/glasses/glasses/sunglasses/3/product/spl6815_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669549/glasses/glasses/sunglasses/3/product/spl6815_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669552/glasses/glasses/sunglasses/3/product/spl6815_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669537/glasses/glasses/sunglasses/3/product/spl6815_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669528/glasses/glasses/sunglasses/3/product/spl6815_w0.jpg.jpg"
+    ],
+    "brand": "ClassicStyle",
+    "total_reviews": 140,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "price": 1700,
+    "description": "Classic round sunglasses with blue-tinted lenses for a refreshing look.",
+    "shape": "Circle",
+    "color": "Grey",
+    "transparentimg_url": "https://iili.io/3V5nf8g.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl6812", "spl6813", "spl6814", "spl7538"]
+  },
+  {
+    "product_id": "spl7538",
+    "title": "Classic Retro Sunglasses - Black Frame",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669564/glasses/glasses/sunglasses/3/product/spl7538_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669556/glasses/glasses/sunglasses/3/product/spl7538_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669551/glasses/glasses/sunglasses/3/product/spl7538_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669566/glasses/glasses/sunglasses/3/product/spl7538_3.jpg.jpg"
+    ],
+    "brand": "RetroVision",
+    "total_reviews": 200,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "price": 1850,
+    "description": "Classic retro sunglasses with a stylish black frame, perfect for all occasions.",
+    "shape": "Circle",
+    "color": "Transparent",
+    "transparentimg_url": "https://iili.io/3V5xsGp.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["spl6812", "spl6813", "spl6814", "spl6815"]
+  }
+]
+[
+  {
+    "product_id": "smt6329",
+    "title": "Trendy Square Sunglasses - Matte Finish",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669638/glasses/glasses/sunglasses/4/product/smt6329_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669644/glasses/glasses/sunglasses/4/product/smt6329_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669639/glasses/glasses/sunglasses/4/product/smt6329_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669642/glasses/glasses/sunglasses/4/product/smt6329_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669631/glasses/glasses/sunglasses/4/product/smt6329_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669643/glasses/glasses/sunglasses/4/product/smt6329_w0.jpg.jpg"
+    ],
+    "brand": "VisionPro",
+    "total_reviews": 95,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "price": 1450,
+    "description": "Trendy square sunglasses with a matte finish and premium lens clarity.",
+    "shape": "Circle",
+    "color": "Black",
+    "transparentimg_url": "https://iili.io/3V50ObV.png",
+    "is_prime": false,
+    "category": "Sunglasses",
+    "similar_products": ["smt6330"]
+  },
+  {
+    "product_id": "smt6330",
+    "title": "Bold Square Sunglasses - Glossy Look",
+    "image_urls": [
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669633/glasses/glasses/sunglasses/4/product/smt6330_0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669637/glasses/glasses/sunglasses/4/product/smt6330_1.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669636/glasses/glasses/sunglasses/4/product/smt6330_2.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669630/glasses/glasses/sunglasses/4/product/smt6330_3.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669640/glasses/glasses/sunglasses/4/product/smt6330_m0.jpg.jpg",
+      "https://res.cloudinary.com/dxu9vk9np/image/upload/v1740669634/glasses/glasses/sunglasses/4/product/smt6330_w0.jpg.jpg"
+    ],
+    "brand": "VisionPro",
+    "total_reviews": 87,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "price": 1500,
+    "description": "Glossy square sunglasses offering both comfort and a bold fashion statement.",
+    "shape": "Circle",
+    "color": "Black",
+    "transparentimg_url": "https://iili.io/3V5roV1.png",
+    "is_prime": true,
+    "category": "Sunglasses",
+    "similar_products": ["smt6329"]
+  }
+]
+
+
+
